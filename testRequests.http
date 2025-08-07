@@ -1,0 +1,18 @@
+### GET - shows http headers ( -i )
+# curl -i http://localhost:8080/hello
+GET http://localhost:8080/hello
+
+### GET a large response (json) file > 1000 entries
+
+# curl -i http://localhost:8080/hello/large-payload
+GET http://localhost:8080/hello/large-payload
+
+### GET with enabled compression for large payload
+
+# curl -i -H "Accept-Encoding: gzip" http://localhost:8080/hello/large-payload
+GET http://localhost:8080/hello/large-payload
+Accept-Encoding: gzip
+
+###
+
+
